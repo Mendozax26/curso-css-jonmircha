@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="es">
+
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Curso de CSS</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/otra-hoja.css">
+    <style>
+      html {
+        scroll-behavior: smooth;
+      }
+    </style>
+  </head>
+
+  <body>
+    <article id="temario-css">
+      <h1>Aprendiendo CSS</h1>
+      <p><i style="font-weight: bold; color: orangered;">Cascading Style Sheet</i> - Hojas de Estilo en Cáscada</p>
+      <h2>Temario del curso</h2>
+      <ul>
+        <li><a href="index.html#selectores-basicos">Selectores básicos</a></li>
+        <li><a href="index.html#selectores-avanzados">Selectores avanzados</a></li>
+        <li><a href="index.html#pseudoclases">PseudoClases </a></li>
+        <li><a href="index.html#pseudoelementos">PseudoElementos </a></li>
+        <li><a href="index.html#agrupar-selectores">Agrupar Selectores </a></li>
+      </ul>
+
+    </article>
+    <hr>
+    <article id="selectores-basicos">
+      <h2>Selectores básicos</h2>
+      <P>Lorem, ipsum dolor sit amet consectetur adipisicing elit.
+        Ab sapiente natus consequatur corporis eius maiores ut quo
+        dolores aperiam? Optio magni
+        ducimus nihil dignissimos mollitia deserunt sapiente alias ipsam fuga!
+      </P>
+      <p id="parrafo-dos">
+        Lorem ipsum dolor sit, amet consectetur adipisicing elit. Quod odit
+        quo ipsa quidem iste, veritatis non hic
+        aspernatur earum amet maiores? In quia accusantium totam enim earum delectus consequatur officia.
+      </p>
+      <p class="text-32 bg-skyblue">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit.
+        Repudiandae ducimus quasi asperiores ipsum consectetur? Ea qui,
+        cumque odio optio reprehenderit magni quaerat ducimus fugiat,
+        molestiae similique delectus dolorum nemo iure?
+      </p>
+      <p class="text-20 bg-steelblue text-white">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Cumque minus
+        perspiciatis
+        quam. Dolor rerum sunt ipsum iusto
+        aliquid reiciendis doloribus
+        necessitatibus doloremque voluptates, velit similique voluptate sed dignissimos qui a.
+      </p>
+      <p class="text-32 bg-steelblue text-white">
+        Lorem ipsum dolor sit amet consectetur, adipisicing elit. Architecto ratione in non
+        quibusdam voluptatibus obcaecati error facere esse placeat pariatur.
+        Quo at facere eius cumeveniet
+        dolorem laudantium vero magnam.
+      </p>
+      <a href="index.html#temario-css">👆</a>
+
+    </article>
+    <hr>
+    <article id="selectores-avanzados">
+      <h2>Selectores-avanzados</h2>
+      <h3>Selectores de hijos</h3>
+      <h4>Selector de hijos directos</h4>
+      <ul class="hijos-directos">
+        <li><b>Primavera</b></li>
+        <li><b>Verano</b></li>
+        <li><b>Otoño</b></li>
+        <li><b>Invierno</b></li>
+      </ul>
+      <h4>Selector de hijos decendientes</h4>
+      <ul class="hijos-descendientes">
+        <li><b>Primavera</b></li>
+        <li><b>Verano</b></li>
+        <li><b>Otoño</b></li>
+        <li><b>Invierno</b></li>
+      </ul>
+      <h3>Selector de Hermanos</h3>
+      <h4>Selector de hermanos (en general)</h4>
+      <ul>
+        <li><b>Primavera</b></li>
+        <li class="hermanos-general"><b>Verano</b></li>
+        <li><b>Otoño</b></li>
+        <li><b>Invierno</b></li>
+      </ul>
+      <h4>Selector de hermanos adyacente</h4>
+      <ul>
+        <li><b>Primavera</b></li>
+        <li class="hermanos-adyacentes"><b>Verano</b></li>
+        <li><b>Otoño</b></li>
+        <li><b>Invierno</b></li>
+      </ul>
+      <h3>Selectores de atributos</h3>
+      <nav class="selectores-atributos">
+        <ul>
+          <li><a href="https://jonmircha.com" target="_blank">Inicio</a></li>
+          <li><a class="menu-item cursos button" href="https://jonmircha.com/cursos" target="_blank">Cursos</a></li>
+          <li><a href="http://jonmircha.com/blog" target="_blank">Blog</a></li>
+          <li><a class="menu-item notas button" href="http://jonmircha.com/notas" target="_blank">Notas</a></li>
+          <li><a href="https://jonmircha.com/cv" target="_blank">CV</a></li>
+          <li><a class="menu item ahora button" href="https://jonmircha.com/ahora" target="_blank">Ahora</a></li>
+          <li><a href="index.html#temario-css">Regresar al temario</a></li>
+        </ul>
+      </nav>
+      <h3>Selector Universal (*)</h3>
+      <ul class="selector-universal">
+        <li><b>Primavera</b></li>
+        <li><b>Verano</b></li>
+        <li><b>Otoño</b></li>
+        <li><b>Invierno</b></li>
+      </ul>
+      <a href="index.html#temario-css">👆</a>
+
+    </article>
+    <hr>
+    <article id="pseudoclases">
+      <h2>Pseudoclases</h2>
+      <form class="form-pseudoclases">
+        <input type="text" name="nombre" placeholder="escribe tu nombre" required>
+        <br>
+        <input type="email" name="correo" placeholder="escribe tu correo" required>
+        <br>
+        <input type="submit" dis>
+      </form>
+      <nav class="menu-pseudoclases">
+        <a href="#Seccion1">Sección 0</a>
+        <a href="#Seccion1">Sección 1</a>
+        <a href="#Seccion1">Sección 2</a>
+        <a href="#Seccion1">Sección 3</a>
+        <a href="#Seccion1">Sección 4</a>
+      </nav>
+      <p class="p-pseudoclases">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Laborum
+        explicabo maxime accusantium excepturi minima, fugit fugiat
+        , cumque officiis delectus iusto, quibusdam consequatur dolorem ipsa deleniti porro deserunt et magni veniam?
+      </p>
+      <ol class="lista-pseudoclases">
+        <li>Mú de Aries</li>
+        <li>Aldebarán de Tauro</li>
+        <li>Saga de Géminis</li>
+        <li>Death Mask de Cancer</li>
+        <li>Aioria de Leo</li>
+        <li>Shaka de Virgo</li>
+        <li>Dohko de Libra</li>
+        <li>Milo de Escorpion</li>
+        <li>Ajoros de Sagitario</li>
+        <li>Shura de Capricornio</li>
+        <li>Camus de Acuario</li>
+        <li>Afrodita de Piscis</li>
+      </ol>
+      <article class="articulo-pseudoclases">
+        <header>Esto es una header</header>
+        <p>Esto es un p</p>
+        <div>Esto es una div</div>
+        <p>Esto es un p</p>
+        <section>Esto es una section</section>
+        <p>Esto es un p</p>
+        <div>Esto es una div</div>
+        <p>Esto es un p</p>
+        <footer>Esto es un footer</footer>
+      </article>
+      <a href="index.html#temario-css">👆</a>
+    </article>
+    <hr>
+    <article class="pseudoelementos">
+      <h2>PseudoElementos</h2>
+      <p>
+        <i>Bandar Myth Cloth Ex</i> <span class="saga-geminis">Saga de Géminis</span>
+        <span class="saga-precio">500</span>
+      </p>
+      <p class="p-pseudoelementos">
+        Lorem ipsum dolor sit, amet consectetur adipisicing elit. Nobis
+        fuga maiores adipisci nam possimus provident, veritatis, mollitia tenetur dolorem eaque quaerat ducimus
+        expedita labore. Soluta nemo maxime iure veritatis accusantium.
+      </p>
+      <input class="input-pseudoelementos" type="text" name="nombre" placeholder="Escribe tu nombre">
+      <br>
+      <a href="index.html#temario-css">👆</a>
+    </article>
+    <hr>
+    <article class="agrupar-selectores">
+      <h2>Agrupar Selectores</h2>
+      <form class="form-agrupar-selectores">
+        <input type="text" name="nombre" placeholder="Escribe tu nombre">
+        <input type="email" name="correo" placeholder="Escribe tu correo">
+        <textarea name="comentarios" placeholder="Escribe tus comentarios"></textarea>
+        <input type="submit">
+      </form>
+
+      <a href="index.html#temario-css">👆</a>
+    </article>
+    <hr>
+
+  </body>
+
+</html>

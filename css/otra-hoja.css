@@ -1,0 +1,272 @@
+h1 {
+  border-color: rgb(100, 255, 247);
+  border-style: solid;
+  text-align: center;
+}
+
+p {
+  color: midnightblue
+}
+
+/* Dar estilos con id es una mala práctica. */
+#parrafo-dos {
+  background-color: skyblue;
+}
+
+.text-20 {
+  font-size: 20px;
+}
+
+.text-32 {
+  font-size: 32px;
+}
+
+.bg-skyblue {
+  background-color: skyblue;
+}
+
+.bg-steelblue {
+  background-color: steelblue;
+}
+
+.text-white {
+  color: white;
+}
+
+/* Selectores de hijos */
+/* Aplica a elementos que estén como hijos directos, es decir, en una lista aplica a los li inmediatamente
+y no aplica a elementos dentro de li, como b, p, etc. */
+.hijos-directos>li {
+  background-color: thistle;
+}
+
+/* aplica a todos los hijos dentro de un elemento, a diferencia del anterior si aplica a todos */
+.hijos-descendientes b {
+  background-color: thistle;
+}
+
+/* Selectores de hermanos */
+/* Aplica a todos los elementos que estén en el mismo nivel pero por debajo del elemento de referencia */
+.hermanos-general~li {
+  background-color: thistle;
+
+}
+
+/* Aplica inmediatamente al hermano por debajo nada más y no a los restantes */
+.hermanos-adyacentes+li {
+  background-color: thistle;
+}
+
+/* Selectores de atributos */
+.selectores-atributos a[href] {
+  color: orangered;
+}
+
+.selectores-atributos a[target=_blank] {
+  font-weight: bold;
+}
+
+.selectores-atributos a[href*=jonmircha] {
+  font-size: 24px;
+}
+
+.selectores-atributos a[href^="http://"] {
+  text-decoration: none;
+}
+
+.selectores-atributos a[href$=".com"] {
+  background-color: black;
+}
+
+.selectores-atributos a[class~=cursos] {
+  background-color: midnightblue;
+}
+
+.selectores-atributos a[class|=menu] {
+  font-style: italic;
+}
+
+/* Selector universal */
+* {
+  font-family: sans-serif;
+}
+
+.selector-universal * {
+  font-size: 24px;
+}
+
+/* PseudoClases */
+.form-pseudoclases *:required {
+  border-color: yellow;
+}
+
+.form-pseudoclases *:valid {
+  border-color: green;
+}
+
+.form-pseudoclases *:invalid {
+  color: red;
+}
+
+/* Hace referencia al foco (o al click, cuando apuntamos a ese elemento */
+.form-pseudoclases *:focus {
+  background-color: skyblue;
+}
+
+/* La propiedad disable deshabilita cualquier input */
+
+/* Propiedad para dar estilo a botones "desactivados" */
+.form-pseudoclases *:disabled {
+  background-color: rosybrown;
+}
+
+/* Pseudoclases para enlaces visitados pero dentro de la clase "menu-pseudoclases" */
+.menu-pseudoclases a:visited {
+  color: rgb(255, 76, 195);
+}
+
+/* El estado visited debe estar arriba de hover para  que siga funcionando incluso después de haberr
+visitado el enlace (si no no se vería), podemos leer más en la documentación del video. */
+
+/* Cualquier elemento tiene el estado hover, es aquel estado en el que tenemos el cursor de mouses en
+el elemento, es decir, al posicionar el mouse por encima aplicaría este estilo. */
+.menu-pseudoclases a:hover {
+  color: rgb(24, 231, 34);
+}
+
+/* hoover aplica sobre cualquier etiquet HTML */
+.p-pseudoclases:hover {
+  font-size: 20px;
+}
+
+/*Cuando el id tiene el target activo se activa este efecto. También se peuden hacer ventanas modales
+con la pseudoclase TARGET*/
+#temario-css:target {
+  background-color: lightgreen;
+}
+
+/* Hay ciertos estilos que se aplican por posición. */
+/* Primer hijo directo de la lista */
+.lista-pseudoclases li:first-child {
+  color: green;
+}
+
+/* Último hijo de la lista */
+.lista-pseudoclases li:last-child {
+  color: rgb(218, 74, 174);
+}
+
+/*NTH child  Recibe un argumento (número de posicion, de hijo a iluminar) */
+.lista-pseudoclases li:nth-child(3) {
+  color: rgb(13, 82, 139);
+}
+
+/* POner argumento más una "n" indiicamos que el estilo se aplicará cada 4 hijos, o 4 eleementos. */
+.lista-pseudoclases li:nth-child(4n) {
+  font-size: 20px;
+}
+
+/* Indicamos que sería de 3 en 3 pero sumando uno , el primer estilo aplica al 4, el segundo al 7, el tercero al 10
+y el ultimo como no alcanza en el 13 (la lista es de 12) se recorre al 1. */
+.lista-pseudoclases li:nth-child(3n+1) {
+  font-weight: bold;
+}
+
+/* Aplicar estilos a elementos pares */
+.lista-pseudoclases li:nth-child(even) {
+  background-color: yellow;
+}
+
+/* Aplicar a elementos impares */
+.lista-pseudoclases li:nth-child(odd) {
+  background-color: orange;
+}
+
+/* Este ejemplo esta mal porque el primer hijo no es un p, es un */
+/* .articulo-pseudoclases p:first-child { */
+/* background-color: pink; */
+/* } */
+
+/* Estamos diciendo, aplica el estilo a primero en su tipo, primero de tipo párrafo */
+.articulo-pseudoclases p:first-of-type {
+  background-color: pink;
+}
+
+/* último en su tipo (último p) */
+.articulo-pseudoclases p:last-of-type {
+  background-color: gray;
+}
+
+/* Indicamos la posición en el argumento */
+.articulo-pseudoclases p:nth-of-type(3) {
+  background-color: fuchsia;
+}
+
+/* La negeacion sirve para aplicar estilos a todo excepto al definido */
+/* EN este caso indicamos, a todos los elementos (*) aplicar el estilo, excepto
+a las etiquetas (p), si queremos mas argumentos separamos por coma (p, .class, #id) */
+.articulo-pseudoclases *:not(p) {
+  background-color: beige;
+}
+
+/* Una pseudoclasses utiliza un ":", pseudoelementos son dos "::", as'se diferencian. */
+
+/* Pseudoelementos after y before nos permiten agregar elementos antes o después. */
+/* Para el uso de after y bfeore, la proiedad conten: es importante, porque el */
+.saga-geminis::before {
+  content: "👆";
+}
+
+.saga-geminis::after {
+  content: "👆";
+}
+
+.saga-precio::before {
+  content: "$";
+  font-weight: bold;
+}
+
+.saga-precio::after {
+  content: "USD";
+  font-weight: bold;
+}
+
+/* Estilos a la primera letra del parrafo */
+.p-pseudoelementos::first-letter {
+  font-weight: bold;
+  font-size: 32px;
+}
+
+/* Estilos a la primera linea, ambas pseudoelementos aplican a elementos de bloque */
+p.p-pseudoelementos::first-line {
+  color: coral;
+}
+
+/* Pseudoelemento que nos ayuda a dar estilos al texto seleccionado dentro de la clase p.pseudoelementos */
+/* Si se quisiera aplicar a todo el documento se usa el selector universal */
+.p-pseudoelementos::selection {
+  color: greenyellow;
+  background-color: black;
+}
+
+/* Cambiar el texto a un placeholder */
+.input-pseudoelementos::placeholder {
+  color: green;
+}
+
+
+/* Agrupación de selectores */
+/* Se aplican estilos a diferentes elementos separando por comas. */
+.form-agrupar-selectores input[type="text"],
+.form-agrupar-selectores input[type="email"],
+.form-agrupar-selectores textarea {
+  border-color: yellow;
+  border-style: dashed;
+  background-color: black;
+  font-size: 20px;
+  display: block;
+  width: 300px;
+  border-width: 2px;
+}
+
+/* CONTINUAR EN EL MINTO 3:08:00 */
